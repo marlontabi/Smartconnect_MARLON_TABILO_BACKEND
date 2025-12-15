@@ -1,0 +1,6 @@
+venv_smart/
+phpMyAdmin/
+__pycache__/
+*.pyc
+*.log
+.env
